@@ -54,7 +54,6 @@ I build Large Language Model (LLM) systems that solve real problems, run them on
 | **[job-search-portal](https://github.com/idrissrb/job-search-portal)** | Team project: I built the scrapers, the pipeline, the FastAPI + React portal and the deployment on my homelab. **~3,800 live offers refreshed 4 times a day**; my teammate's classifier reaches a macro-F1 of 0.79, against 0.58 for the job sites' own categories | Python · FastAPI · React · scikit-learn · Docker |
 | **[homelab](https://github.com/faressjebali/homelab)** | A recycled 4 GB laptop running **11 containers** (tandhim, the job portal, a Matrix server, a camera), each with a memory cap, reachable only through Tailscale behind a ufw firewall; a full reboot brings everything back, and a watchdog I wrote after diagnosing a process leak keeps the camera alive | Ubuntu Server · Docker Compose · Tailscale |
 | **[padelbook-v2](https://github.com/faressjebali/padelbook-v2)** | Team of six, **I was the Scrum Master**: 3 sprints, 86 story points, every story through a branch, a pull request and a green CI. A booking API that never double-books: **10 simultaneous bookings give 1 success and 9 conflicts**; 265 tests | Python · FastAPI · SQLite · pytest · Jira |
-| **[nids-ml](https://github.com/faressjebali/nids-ml)** | Network intrusion detection: trained on UNSW-NB15, tested on CIC-IDS2017 to measure generalisation. *In progress* | Python · PyTorch · scikit-learn |
 
 ---
 
