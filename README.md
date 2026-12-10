@@ -3,6 +3,7 @@
 I'm a **4th-year Networks & Telecommunications engineering student (RT4) at [INSAT](https://insat.rnu.tn)** (Institut National des Sciences Appliquées et de Technologie, Tunis), focused on **AI/LLM engineering and MLOps**.
 I build Large Language Model (LLM) systems that solve real problems, run them on infrastructure I set up myself, and measure them on real test sets.
 
+- **Team work:** Scrum Master of a 6-person team (padelbook-v2), two projects built in a pair with [Idriss Rebah](https://github.com/idrissrb)
 - **Hands-on with:** LLM APIs and structured outputs, prompt engineering, Docker & Compose, GitHub Actions, FastAPI, Linux servers, Tailscale
 - **Security background:** AI & Network Security intern at Tunisie Telecom, where I built an AI-driven SOC agent that automates security alert handling
 - **Currently learning:** PyTorch, RAG, LangGraph & MCP agents, LoRA fine-tuning, MLflow, vLLM and AWS
@@ -48,10 +49,11 @@ I build Large Language Model (LLM) systems that solve real problems, run them on
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[tandhim](https://github.com/faressjebali/tandhim)** | Self-hosted LLM pipeline that reads my class's Messenger chat (70+ students, in Tunisian Darija), emails, Classroom and Drive, and turns them into one to-do list; dates are computed by code, not by the model. **95% precision on 32 hand-labelled messages**, 233 unit tests, in daily use | TypeScript · Next.js · SQLite · Gemini · Docker |
+| **[tandhim](https://github.com/faressjebali/tandhim)** | Self-hosted LLM pipeline that reads my class's Messenger chat (70+ students, in Tunisian Darija), emails, Classroom and Drive, and turns them into one to-do list; dates are computed by code, not by the model. **95% precision on 32 hand-labelled cases (21 real conversations)**, 233 unit tests, in daily use | TypeScript · Next.js · SQLite · Gemini · Docker |
 | **[table-to-till](https://github.com/faressjebali/table-to-till)** | QR ordering, a real-time staff app and a Python agent that types every order into a café's Windows till, which has no API. **60/60 orders on a till emulator, median 10.6 s**, 604 automated tests. Team of two, [live demo](https://faressjebali.github.io/table-to-till/) | TypeScript · React · Node.js · PostgreSQL · Python |
-| **[job-search-portal](https://github.com/idrissrb/job-search-portal)** | Team project: I built the scrapers, the pipeline, the FastAPI + React portal and the deployment on my homelab. **~3,800 live offers refreshed 4 times a day**; my teammate's classifier reaches a macro-F1 of 0.79 | Python · FastAPI · React · scikit-learn · Docker |
-| **[homelab](https://github.com/faressjebali/homelab)** | A recycled 4 GB laptop turned server: tandhim, the job portal, a Matrix server and a camera, each in Docker with a memory cap, reachable only through Tailscale, with a watchdog I wrote after diagnosing a process leak | Ubuntu Server · Docker Compose · Tailscale |
+| **[job-search-portal](https://github.com/idrissrb/job-search-portal)** | Team project: I built the scrapers, the pipeline, the FastAPI + React portal and the deployment on my homelab. **~3,800 live offers refreshed 4 times a day**; my teammate's classifier reaches a macro-F1 of 0.79, against 0.58 for the job sites' own categories | Python · FastAPI · React · scikit-learn · Docker |
+| **[homelab](https://github.com/faressjebali/homelab)** | A recycled 4 GB laptop running **11 containers** (tandhim, the job portal, a Matrix server, a camera), each with a memory cap, reachable only through Tailscale behind a ufw firewall; a full reboot brings everything back, and a watchdog I wrote after diagnosing a process leak keeps the camera alive | Ubuntu Server · Docker Compose · Tailscale |
+| **[padelbook-v2](https://github.com/faressjebali/padelbook-v2)** | Team of six, **I was the Scrum Master**: 3 sprints, 86 story points, every story through a branch, a pull request and a green CI. A booking API that never double-books: **10 simultaneous bookings give 1 success and 9 conflicts**; 265 tests | Python · FastAPI · SQLite · pytest · Jira |
 | **[nids-ml](https://github.com/faressjebali/nids-ml)** | Network intrusion detection: trained on UNSW-NB15, tested on CIC-IDS2017 to measure generalisation. *In progress* | Python · PyTorch · scikit-learn |
 
 ---
