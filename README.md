@@ -1,25 +1,59 @@
-### Hi, I'm Fares 👋
+## Hi, I'm Fares
 
-Telecom & networks engineering student at **INSAT** (Tunisia), focused on **applied AI**: machine learning for security, anomaly detection, and LLM-powered tools that solve real problems. I like building things I actually use, and running them myself.
+I'm a **4th-year Networks & Telecommunications engineering student (RT4) at [INSAT](https://insat.rnu.tn)** (Institut National des Sciences Appliquées et de Technologie, Tunis), focused on **AI/LLM engineering and MLOps**.
+I build Large Language Model (LLM) systems that solve real problems, run them on infrastructure I set up myself, and measure them on real test sets.
 
-#### 🔭 Featured projects
+- **Hands-on with:** LLM APIs and structured outputs, prompt engineering, Docker & Compose, GitHub Actions, FastAPI, Linux servers, Tailscale
+- **Security background:** AI & Network Security intern at Tunisie Telecom, where I built an AI-driven SOC agent that automates security alert handling
+- **Currently learning:** PyTorch, RAG, LangGraph & MCP agents, LoRA fine-tuning, MLflow, vLLM and AWS
+- **Looking for:** a 14-week summer internship in AI/LLM engineering or MLOps, 1 June – 10 September 2027
 
-| Project | What it is | Stack |
+---
+## Tech stack
+
+**AI & Machine Learning**
+
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**MLOps & Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+
+**Languages, web & databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+---
+
+## Featured projects
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**tandhim**](https://github.com/faressjebali/tandhim) | Self-hosted study planner: an LLM reads my class group chat (in Tunisian Darija), emails, Classroom and Drive, and turns them into one reliable to-do list and timetable. 95 % extraction precision on a real test set. | TypeScript · Next.js · SQLite · Gemini |
-| [**table-to-till**](https://github.com/faressjebali/table-to-till) | QR ordering at the table, a staff PWA, and an agent that types every sale into a legacy till — built for a real café ([live demo](https://faressjebali.github.io/table-to-till/)). Two-person project. | TypeScript · React · Node.js · PostgreSQL · Python |
-| [**jobsearch**](https://github.com/idrissrb/job-search-portal) | Every Tunisian job offer in one place: scrapes 3 job sites, classifies each offer into 15 domains with ML (macro F1 0.79 on hand-checked offers, beating the sites' own categories), and serves a portal that refreshes itself 4× a day ([live](https://jobsearch.tail09ac93.ts.net)). Two-person project. | Python · scikit-learn · FastAPI · React · Docker |
-| [**face-auth-system**](https://github.com/faressjebali/face-auth-system) | Face authentication with liveness and deepfake detection, cancelable biometrics and an encrypted embedding vault. | Python · OpenCV · DeepFace |
-| [**nids-ml**](https://github.com/faressjebali/nids-ml) | Machine learning for network intrusion detection (UNSW-NB15, CIC-IDS2017). *Work in progress.* | Python |
-| [**homelab**](https://github.com/faressjebali/homelab) | A recycled laptop turned home server: web app, Matrix server and a motion-detection camera, all in Docker, reachable only through Tailscale. | Docker · Linux · Tailscale |
+| **[tandhim](https://github.com/faressjebali/tandhim)** | Self-hosted LLM pipeline that reads my class's Messenger chat (70+ students, in Tunisian Darija), emails, Classroom and Drive, and turns them into one to-do list; dates are computed by code, not by the model. **95% precision on 32 hand-labelled messages**, 233 unit tests, in daily use | TypeScript · Next.js · SQLite · Gemini · Docker |
+| **[table-to-till](https://github.com/faressjebali/table-to-till)** | QR ordering, a real-time staff app and a Python agent that types every order into a café's Windows till, which has no API. **60/60 orders on a till emulator, median 10.6 s**, 604 automated tests. Team of two, [live demo](https://faressjebali.github.io/table-to-till/) | TypeScript · React · Node.js · PostgreSQL · Python |
+| **[job-search-portal](https://github.com/idrissrb/job-search-portal)** | Team project: I built the scrapers, the pipeline, the FastAPI + React portal and the deployment on my homelab. **~3,800 live offers refreshed 4 times a day**; my teammate's classifier reaches a macro-F1 of 0.79 | Python · FastAPI · React · scikit-learn · Docker |
+| **[homelab](https://github.com/faressjebali/homelab)** | A recycled 4 GB laptop turned server: tandhim, the job portal, a Matrix server and a camera, each in Docker with a memory cap, reachable only through Tailscale, with a watchdog I wrote after diagnosing a process leak | Ubuntu Server · Docker Compose · Tailscale |
+| **[nids-ml](https://github.com/faressjebali/nids-ml)** | Network intrusion detection: trained on UNSW-NB15, tested on CIC-IDS2017 to measure generalisation. *In progress* | Python · PyTorch · scikit-learn |
 
-#### 🧠 What I work with
+---
 
-- **AI / ML:** scikit-learn, TensorFlow/Keras, anomaly detection, computer vision, LLM APIs with structured outputs
-- **Networks & security:** intrusion detection, Linux, Docker, Tailscale, self-hosting
-- **Web:** TypeScript, React, Next.js, Node.js, PostgreSQL, SQLite, PWAs
-- **Also:** Python, operations research (Gurobi), Git & CI
-
-#### 📫 Contact
-
-[LinkedIn](https://www.linkedin.com/in/fares-jebali) · [faressjebali.github.io](https://faressjebali.github.io)
+[LinkedIn](https://www.linkedin.com/in/fares-jebali) · [Portfolio](https://faressjebali.github.io) · fares.jebali@insat.ucar.tn
